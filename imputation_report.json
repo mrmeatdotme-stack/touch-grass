@@ -1,0 +1,27 @@
+{
+ "gap1_survey_it_depends": {
+  "people_filled": 165,
+  "people_used_to_learn_trend": 1057,
+  "guess_error_mae_on_0_3_scale": 0.84,
+  "error_if_guessing_average": 0.88,
+  "guess_vs_actual_correlation": 0.22,
+  "avg_guessed_tiredness_0_3": 1.71,
+  "avg_tiredness_of_answerers_0_3": 1.73,
+  "burnout_of_filled_people_before": 58.9,
+  "burnout_of_filled_people_after": 57.9
+ },
+ "gap2_mobilewell_short_loggers": {
+  "shrink_k_screen_h": 0.94,
+  "shrink_k_unlocks": 0.52,
+  "shrink_k_night_min": 1.93,
+  "people_added": 29,
+  "people_before": 345,
+  "people_after": 374,
+  "added_by_age_group": {
+   "20-39": 13,
+   "40-59": 11,
+   "60+": 4,
+   "Under 20": 1
+  }
+ }
+}

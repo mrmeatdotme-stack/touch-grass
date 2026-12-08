@@ -1,0 +1,1340 @@
+{
+ "correlations": [
+  {
+   "dataset": "B",
+   "x": "screen_h",
+   "y": "burnout_0_100",
+   "n": 1222,
+   "rho": 0.287,
+   "lo": 0.234,
+   "hi": 0.337,
+   "p": 1.4e-24
+  },
+  {
+   "dataset": "B",
+   "x": "screen_h",
+   "y": "focus_0_100",
+   "n": 1222,
+   "rho": -0.271,
+   "lo": -0.322,
+   "hi": -0.218,
+   "p": 5.2e-22
+  },
+  {
+   "dataset": "B",
+   "x": "screen_h",
+   "y": "wellbeing_0_100",
+   "n": 1222,
+   "rho": -0.035,
+   "lo": -0.09,
+   "hi": 0.022,
+   "p": 0.23
+  },
+  {
+   "dataset": "B",
+   "x": "social_media_h",
+   "y": "burnout_0_100",
+   "n": 1222,
+   "rho": 0.082,
+   "lo": 0.026,
+   "hi": 0.137,
+   "p": 0.0042
+  },
+  {
+   "dataset": "B",
+   "x": "social_media_h",
+   "y": "focus_0_100",
+   "n": 1222,
+   "rho": -0.133,
+   "lo": -0.188,
+   "hi": -0.077,
+   "p": 3.2e-06
+  },
+  {
+   "dataset": "B",
+   "x": "social_media_h",
+   "y": "wellbeing_0_100",
+   "n": 1222,
+   "rho": -0.09,
+   "lo": -0.146,
+   "hi": -0.035,
+   "p": 0.0015
+  },
+  {
+   "dataset": "C",
+   "x": "social_media_h",
+   "y": "burnout_0_100",
+   "n": 456,
+   "rho": 0.203,
+   "lo": 0.113,
+   "hi": 0.289,
+   "p": 1.2e-05
+  },
+  {
+   "dataset": "C",
+   "x": "social_media_h",
+   "y": "dbs_exhaustion_0_100",
+   "n": 456,
+   "rho": 0.197,
+   "lo": 0.107,
+   "hi": 0.284,
+   "p": 2.2e-05
+  },
+  {
+   "dataset": "C",
+   "x": "social_media_h",
+   "y": "stress_0_100",
+   "n": 456,
+   "rho": 0.107,
+   "lo": 0.015,
+   "hi": 0.196,
+   "p": 0.023
+  },
+  {
+   "dataset": "D",
+   "x": "screen_h",
+   "y": "burnout_0_100",
+   "n": 345,
+   "rho": 0.092,
+   "lo": -0.013,
+   "hi": 0.196,
+   "p": 0.087
+  },
+  {
+   "dataset": "D",
+   "x": "screen_h",
+   "y": "focus_0_100",
+   "n": 345,
+   "rho": -0.09,
+   "lo": -0.194,
+   "hi": 0.016,
+   "p": 0.096
+  },
+  {
+   "dataset": "D",
+   "x": "screen_h",
+   "y": "distress_0_100",
+   "n": 345,
+   "rho": 0.111,
+   "lo": 0.005,
+   "hi": 0.214,
+   "p": 0.04
+  },
+  {
+   "dataset": "D",
+   "x": "screen_h",
+   "y": "anxiety_0_100",
+   "n": 345,
+   "rho": 0.112,
+   "lo": 0.006,
+   "hi": 0.215,
+   "p": 0.038
+  },
+  {
+   "dataset": "D",
+   "x": "screen_h",
+   "y": "stress_0_100",
+   "n": 342,
+   "rho": 0.027,
+   "lo": -0.079,
+   "hi": 0.133,
+   "p": 0.61
+  },
+  {
+   "dataset": "D",
+   "x": "screen_h",
+   "y": "work_satisfaction_0_100",
+   "n": 345,
+   "rho": -0.029,
+   "lo": -0.134,
+   "hi": 0.077,
+   "p": 0.6
+  },
+  {
+   "dataset": "D",
+   "x": "screen_h",
+   "y": "wellbeing_0_100",
+   "n": 345,
+   "rho": 0.036,
+   "lo": -0.07,
+   "hi": 0.141,
+   "p": 0.5
+  },
+  {
+   "dataset": "D",
+   "x": "screen_h",
+   "y": "loneliness_0_100",
+   "n": 345,
+   "rho": 0.008,
+   "lo": -0.098,
+   "hi": 0.113,
+   "p": 0.88
+  },
+  {
+   "dataset": "D",
+   "x": "unlocks_per_day",
+   "y": "burnout_0_100",
+   "n": 345,
+   "rho": -0.027,
+   "lo": -0.132,
+   "hi": 0.079,
+   "p": 0.62
+  },
+  {
+   "dataset": "D",
+   "x": "unlocks_per_day",
+   "y": "focus_0_100",
+   "n": 345,
+   "rho": 0.005,
+   "lo": -0.1,
+   "hi": 0.111,
+   "p": 0.92
+  },
+  {
+   "dataset": "D",
+   "x": "unlocks_per_day",
+   "y": "distress_0_100",
+   "n": 345,
+   "rho": -0.074,
+   "lo": -0.178,
+   "hi": 0.032,
+   "p": 0.17
+  },
+  {
+   "dataset": "D",
+   "x": "unlocks_per_day",
+   "y": "anxiety_0_100",
+   "n": 345,
+   "rho": -0.041,
+   "lo": -0.146,
+   "hi": 0.064,
+   "p": 0.44
+  },
+  {
+   "dataset": "D",
+   "x": "unlocks_per_day",
+   "y": "stress_0_100",
+   "n": 342,
+   "rho": 0.03,
+   "lo": -0.076,
+   "hi": 0.136,
+   "p": 0.58
+  },
+  {
+   "dataset": "D",
+   "x": "unlocks_per_day",
+   "y": "work_satisfaction_0_100",
+   "n": 345,
+   "rho": 0.051,
+   "lo": -0.055,
+   "hi": 0.156,
+   "p": 0.34
+  },
+  {
+   "dataset": "D",
+   "x": "unlocks_per_day",
+   "y": "wellbeing_0_100",
+   "n": 345,
+   "rho": 0.13,
+   "lo": 0.025,
+   "hi": 0.232,
+   "p": 0.016
+  },
+  {
+   "dataset": "D",
+   "x": "unlocks_per_day",
+   "y": "loneliness_0_100",
+   "n": 345,
+   "rho": -0.015,
+   "lo": -0.121,
+   "hi": 0.09,
+   "p": 0.77
+  },
+  {
+   "dataset": "D",
+   "x": "night_min",
+   "y": "burnout_0_100",
+   "n": 345,
+   "rho": 0.095,
+   "lo": -0.011,
+   "hi": 0.199,
+   "p": 0.078
+  },
+  {
+   "dataset": "D",
+   "x": "night_min",
+   "y": "focus_0_100",
+   "n": 345,
+   "rho": -0.053,
+   "lo": -0.157,
+   "hi": 0.053,
+   "p": 0.33
+  },
+  {
+   "dataset": "D",
+   "x": "night_min",
+   "y": "distress_0_100",
+   "n": 345,
+   "rho": 0.131,
+   "lo": 0.026,
+   "hi": 0.234,
+   "p": 0.015
+  },
+  {
+   "dataset": "D",
+   "x": "night_min",
+   "y": "anxiety_0_100",
+   "n": 345,
+   "rho": 0.122,
+   "lo": 0.017,
+   "hi": 0.225,
+   "p": 0.023
+  },
+  {
+   "dataset": "D",
+   "x": "night_min",
+   "y": "stress_0_100",
+   "n": 342,
+   "rho": 0.112,
+   "lo": 0.006,
+   "hi": 0.215,
+   "p": 0.039
+  },
+  {
+   "dataset": "D",
+   "x": "night_min",
+   "y": "work_satisfaction_0_100",
+   "n": 345,
+   "rho": -0.06,
+   "lo": -0.164,
+   "hi": 0.046,
+   "p": 0.27
+  },
+  {
+   "dataset": "D",
+   "x": "night_min",
+   "y": "wellbeing_0_100",
+   "n": 345,
+   "rho": 0.025,
+   "lo": -0.081,
+   "hi": 0.13,
+   "p": 0.65
+  },
+  {
+   "dataset": "D",
+   "x": "night_min",
+   "y": "loneliness_0_100",
+   "n": 345,
+   "rho": 0.129,
+   "lo": 0.024,
+   "hi": 0.231,
+   "p": 0.016
+  },
+  {
+   "dataset": "D",
+   "x": "morning_lag_min",
+   "y": "burnout_0_100",
+   "n": 345,
+   "rho": -0.005,
+   "lo": -0.111,
+   "hi": 0.101,
+   "p": 0.93
+  },
+  {
+   "dataset": "D",
+   "x": "morning_lag_min",
+   "y": "focus_0_100",
+   "n": 345,
+   "rho": -0.026,
+   "lo": -0.131,
+   "hi": 0.08,
+   "p": 0.63
+  },
+  {
+   "dataset": "D",
+   "x": "morning_lag_min",
+   "y": "distress_0_100",
+   "n": 345,
+   "rho": 0.03,
+   "lo": -0.076,
+   "hi": 0.135,
+   "p": 0.58
+  },
+  {
+   "dataset": "D",
+   "x": "morning_lag_min",
+   "y": "anxiety_0_100",
+   "n": 345,
+   "rho": 0.021,
+   "lo": -0.084,
+   "hi": 0.127,
+   "p": 0.69
+  },
+  {
+   "dataset": "D",
+   "x": "morning_lag_min",
+   "y": "stress_0_100",
+   "n": 342,
+   "rho": 0.005,
+   "lo": -0.102,
+   "hi": 0.111,
+   "p": 0.93
+  },
+  {
+   "dataset": "D",
+   "x": "morning_lag_min",
+   "y": "work_satisfaction_0_100",
+   "n": 345,
+   "rho": -0.005,
+   "lo": -0.11,
+   "hi": 0.101,
+   "p": 0.93
+  },
+  {
+   "dataset": "D",
+   "x": "morning_lag_min",
+   "y": "wellbeing_0_100",
+   "n": 345,
+   "rho": -0.006,
+   "lo": -0.112,
+   "hi": 0.099,
+   "p": 0.91
+  },
+  {
+   "dataset": "D",
+   "x": "morning_lag_min",
+   "y": "loneliness_0_100",
+   "n": 345,
+   "rho": -0.024,
+   "lo": -0.129,
+   "hi": 0.082,
+   "p": 0.66
+  },
+  {
+   "dataset": "E",
+   "x": "screen_h",
+   "y": "focus_0_100",
+   "n": 221,
+   "rho": 0.055,
+   "lo": -0.078,
+   "hi": 0.186,
+   "p": 0.42
+  },
+  {
+   "dataset": "E",
+   "x": "social_media_h",
+   "y": "focus_0_100",
+   "n": 221,
+   "rho": 0.067,
+   "lo": -0.065,
+   "hi": 0.198,
+   "p": 0.32
+  }
+ ],
+ "pooled_screen_burnout": {
+  "r": 0.236,
+  "lo": 0.195,
+  "hi": 0.277,
+  "I2": 0.83,
+  "k": 3,
+  "n": 2023
+ },
+ "pooled_screen_focus": {
+  "r": -0.198,
+  "lo": -0.243,
+  "hi": -0.153,
+  "I2": 0.92,
+  "k": 3,
+  "n": 1788
+ },
+ "pooled_selfreport_burnout": {
+  "r": 0.265,
+  "lo": 0.219,
+  "hi": 0.309,
+  "I2": 0.62,
+  "k": 2,
+  "n": 1678
+ },
+ "pooled_logged_all": {
+  "r": 0.014,
+  "lo": -0.051,
+  "hi": 0.079,
+  "I2": 0.68,
+  "k": 3,
+  "n": 911
+ },
+ "dose_B": [
+  {
+   "band": "<2h",
+   "burnout_0_100": 43.8,
+   "focus_0_100": 66.1,
+   "wellbeing_0_100": 58.2,
+   "n": 70
+  },
+  {
+   "band": "2-4h",
+   "burnout_0_100": 50.6,
+   "focus_0_100": 53.0,
+   "wellbeing_0_100": 55.3,
+   "n": 241
+  },
+  {
+   "band": "4-6h",
+   "burnout_0_100": 55.9,
+   "focus_0_100": 48.3,
+   "wellbeing_0_100": 53.8,
+   "n": 367
+  },
+  {
+   "band": "6-8h",
+   "burnout_0_100": 66.0,
+   "focus_0_100": 40.5,
+   "wellbeing_0_100": 51.9,
+   "n": 322
+  },
+  {
+   "band": "8h+",
+   "burnout_0_100": 66.3,
+   "focus_0_100": 35.7,
+   "wellbeing_0_100": 54.5,
+   "n": 222
+  }
+ ],
+ "dose_D": [
+  {
+   "band": "<2h",
+   "burnout_0_100": 43.3,
+   "focus_0_100": 64.9,
+   "distress_0_100": 34.3,
+   "anxiety_0_100": 25.1,
+   "work_satisfaction_0_100": 59.6,
+   "n": 19
+  },
+  {
+   "band": "2-4h",
+   "burnout_0_100": 37.4,
+   "focus_0_100": 83.5,
+   "distress_0_100": 19.6,
+   "anxiety_0_100": 21.9,
+   "work_satisfaction_0_100": 59.0,
+   "n": 105
+  },
+  {
+   "band": "4-6h",
+   "burnout_0_100": 40.3,
+   "focus_0_100": 74.3,
+   "distress_0_100": 23.5,
+   "anxiety_0_100": 24.5,
+   "work_satisfaction_0_100": 61.7,
+   "n": 114
+  },
+  {
+   "band": "6-8h",
+   "burnout_0_100": 45.4,
+   "focus_0_100": 70.8,
+   "distress_0_100": 28.8,
+   "anxiety_0_100": 30.1,
+   "work_satisfaction_0_100": 56.2,
+   "n": 80
+  },
+  {
+   "band": "8h+",
+   "burnout_0_100": 40.4,
+   "focus_0_100": 74.1,
+   "distress_0_100": 25.4,
+   "anxiety_0_100": 24.3,
+   "work_satisfaction_0_100": 53.1,
+   "n": 27
+  }
+ ],
+ "dose_C": [
+  {
+   "social_media_band": "<1h",
+   "burnout_0_100": 45.1,
+   "stress_0_100": 41.7,
+   "n": 12
+  },
+  {
+   "social_media_band": "1-3h",
+   "burnout_0_100": 41.6,
+   "stress_0_100": 48.5,
+   "n": 51
+  },
+  {
+   "social_media_band": "4-6h",
+   "burnout_0_100": 57.8,
+   "stress_0_100": 53.0,
+   "n": 168
+  },
+  {
+   "social_media_band": "7-10h",
+   "burnout_0_100": 59.2,
+   "stress_0_100": 53.0,
+   "n": 157
+  },
+  {
+   "social_media_band": ">10h",
+   "burnout_0_100": 60.8,
+   "stress_0_100": 57.4,
+   "n": 68
+  }
+ ],
+ "B_high_burnout_share": {
+  "1.5": 8.6,
+  "3.0": 17.0,
+  "5.0": 28.1,
+  "7.0": 46.6,
+  "9.0": 42.8
+ },
+ "E_categories": [
+  {
+   "category": "Total",
+   "mean_min_per_h": 13.48,
+   "within_r_with_productivity": -0.157,
+   "between_rho": 0.018,
+   "obs": 27151,
+   "people": 221
+  },
+  {
+   "category": "Social media",
+   "mean_min_per_h": 3.93,
+   "within_r_with_productivity": -0.127,
+   "between_rho": 0.042,
+   "obs": 27151,
+   "people": 221
+  },
+  {
+   "category": "Video streaming",
+   "mean_min_per_h": 2.76,
+   "within_r_with_productivity": -0.078,
+   "between_rho": 0.053,
+   "obs": 27151,
+   "people": 221
+  },
+  {
+   "category": "Messengers",
+   "mean_min_per_h": 2.52,
+   "within_r_with_productivity": -0.061,
+   "between_rho": -0.062,
+   "obs": 27151,
+   "people": 221
+  },
+  {
+   "category": "Browsers",
+   "mean_min_per_h": 1.05,
+   "within_r_with_productivity": -0.055,
+   "between_rho": -0.063,
+   "obs": 27151,
+   "people": 221
+  },
+  {
+   "category": "Games",
+   "mean_min_per_h": 0.99,
+   "within_r_with_productivity": -0.056,
+   "between_rho": 0.193,
+   "obs": 27151,
+   "people": 221
+  },
+  {
+   "category": "Notifications",
+   "mean_min_per_h": 0.83,
+   "within_r_with_productivity": -0.026,
+   "between_rho": -0.061,
+   "obs": 27000,
+   "people": 220
+  },
+  {
+   "category": "Fragmentation",
+   "mean_min_per_h": 0.19,
+   "within_r_with_productivity": -0.006,
+   "between_rho": 0.009,
+   "obs": 25035,
+   "people": 221
+  }
+ ],
+ "B_primary_use": [
+  {
+   "primary_use": "Work or study",
+   "burnout_0_100": 55.3,
+   "focus_0_100": 49.2,
+   "screen_h": 5.4,
+   "n": 359
+  },
+  {
+   "primary_use": "Communication",
+   "burnout_0_100": 58.1,
+   "focus_0_100": 45.7,
+   "screen_h": 5.4,
+   "n": 176
+  },
+  {
+   "primary_use": "Social media",
+   "burnout_0_100": 59.1,
+   "focus_0_100": 43.7,
+   "screen_h": 5.8,
+   "n": 271
+  },
+  {
+   "primary_use": "Entertainment",
+   "burnout_0_100": 59.9,
+   "focus_0_100": 46.6,
+   "screen_h": 5.7,
+   "n": 206
+  },
+  {
+   "primary_use": "Gaming",
+   "burnout_0_100": 62.8,
+   "focus_0_100": 41.3,
+   "screen_h": 6.2,
+   "n": 144
+  },
+  {
+   "primary_use": "Other",
+   "burnout_0_100": 65.3,
+   "focus_0_100": 45.1,
+   "screen_h": 5.6,
+   "n": 66
+  }
+ ],
+ "B_primary_use_kruskal_p": 0.007,
+ "B_habits": [
+  {
+   "x": "breaks_0_100",
+   "y": "burnout_0_100",
+   "n": 1222,
+   "rho": -0.349,
+   "lo": -0.397,
+   "hi": -0.298,
+   "p": 3.2e-36,
+   "rho_focus": 0.418
+  },
+  {
+   "x": "waking_phone_0_100",
+   "y": "burnout_0_100",
+   "n": 1222,
+   "rho": 0.322,
+   "lo": 0.27,
+   "hi": 0.371,
+   "p": 8.6e-31,
+   "rho_focus": -0.367
+  },
+  {
+   "x": "checking_0_100",
+   "y": "burnout_0_100",
+   "n": 1222,
+   "rho": 0.276,
+   "lo": 0.223,
+   "hi": 0.327,
+   "p": 8.7e-23,
+   "rho_focus": -0.34
+  },
+  {
+   "x": "bedtime_phone_0_100",
+   "y": "burnout_0_100",
+   "n": 1222,
+   "rho": 0.122,
+   "lo": 0.066,
+   "hi": 0.177,
+   "p": 1.9e-05,
+   "rho_focus": -0.169
+  },
+  {
+   "x": "uses_controls",
+   "y": "burnout_0_100",
+   "n": 1222,
+   "rho": -0.037,
+   "lo": -0.093,
+   "hi": 0.019,
+   "p": 0.2,
+   "rho_focus": 0.183
+  },
+  {
+   "x": "screen_h",
+   "y": "burnout_0_100",
+   "n": 1222,
+   "rho": 0.287,
+   "lo": 0.234,
+   "hi": 0.337,
+   "p": 1.4e-24,
+   "rho_focus": -0.271
+  },
+  {
+   "x": "social_media_h",
+   "y": "burnout_0_100",
+   "n": 1222,
+   "rho": 0.082,
+   "lo": 0.026,
+   "hi": 0.137,
+   "p": 0.0042,
+   "rho_focus": -0.133
+  }
+ ],
+ "C_subscales": {
+  "dbs_aging_0_100": 55.9,
+  "dbs_deprivation_0_100": 58.7,
+  "dbs_exhaustion_0_100": 55.8
+ },
+ "age_table": [
+  {
+   "dataset": "B",
+   "age_group20": "20-39",
+   "screen_h": 5.7,
+   "social_media_h": 2.6,
+   "burnout_0_100": 59.0,
+   "focus_0_100": 45.7,
+   "distress_0_100": NaN,
+   "anxiety_0_100": NaN,
+   "work_satisfaction_0_100": NaN,
+   "unlocks_per_day": NaN,
+   "night_min": NaN,
+   "n": 884
+  },
+  {
+   "dataset": "B",
+   "age_group20": "40-59",
+   "screen_h": 4.4,
+   "social_media_h": 2.2,
+   "burnout_0_100": 48.2,
+   "focus_0_100": 53.5,
+   "distress_0_100": NaN,
+   "anxiety_0_100": NaN,
+   "work_satisfaction_0_100": NaN,
+   "unlocks_per_day": NaN,
+   "night_min": NaN,
+   "n": 122
+  },
+  {
+   "dataset": "B",
+   "age_group20": "Under 20",
+   "screen_h": 6.3,
+   "social_media_h": 3.1,
+   "burnout_0_100": 63.8,
+   "focus_0_100": 42.5,
+   "distress_0_100": NaN,
+   "anxiety_0_100": NaN,
+   "work_satisfaction_0_100": NaN,
+   "unlocks_per_day": NaN,
+   "night_min": NaN,
+   "n": 216
+  },
+  {
+   "dataset": "C",
+   "age_group20": "20-39",
+   "screen_h": NaN,
+   "social_media_h": 6.6,
+   "burnout_0_100": 56.6,
+   "focus_0_100": NaN,
+   "distress_0_100": NaN,
+   "anxiety_0_100": NaN,
+   "work_satisfaction_0_100": NaN,
+   "unlocks_per_day": NaN,
+   "night_min": NaN,
+   "n": 456
+  },
+  {
+   "dataset": "D",
+   "age_group20": "20-39",
+   "screen_h": 5.1,
+   "social_media_h": NaN,
+   "burnout_0_100": 41.1,
+   "focus_0_100": 74.5,
+   "distress_0_100": 23.8,
+   "anxiety_0_100": 23.7,
+   "work_satisfaction_0_100": 62.1,
+   "unlocks_per_day": 56.3,
+   "night_min": 33.7,
+   "n": 132
+  },
+  {
+   "dataset": "D",
+   "age_group20": "40-59",
+   "screen_h": 4.9,
+   "social_media_h": NaN,
+   "burnout_0_100": 40.9,
+   "focus_0_100": 75.6,
+   "distress_0_100": 25.6,
+   "anxiety_0_100": 27.5,
+   "work_satisfaction_0_100": 52.7,
+   "unlocks_per_day": 47.1,
+   "night_min": 25.9,
+   "n": 138
+  },
+  {
+   "dataset": "D",
+   "age_group20": "60+",
+   "screen_h": 5.1,
+   "social_media_h": NaN,
+   "burnout_0_100": 39.5,
+   "focus_0_100": 77.6,
+   "distress_0_100": 22.7,
+   "anxiety_0_100": 22.8,
+   "work_satisfaction_0_100": 64.4,
+   "unlocks_per_day": 46.3,
+   "night_min": 24.8,
+   "n": 73
+  },
+  {
+   "dataset": "D",
+   "age_group20": "Under 20",
+   "screen_h": 5.9,
+   "social_media_h": NaN,
+   "burnout_0_100": 59.4,
+   "focus_0_100": 100.0,
+   "distress_0_100": 31.5,
+   "anxiety_0_100": 28.6,
+   "work_satisfaction_0_100": 66.7,
+   "unlocks_per_day": 51.9,
+   "night_min": 67.5,
+   "n": 2
+  },
+  {
+   "dataset": "E",
+   "age_group20": "20-39",
+   "screen_h": 3.1,
+   "social_media_h": 0.9,
+   "burnout_0_100": NaN,
+   "focus_0_100": 68.7,
+   "distress_0_100": NaN,
+   "anxiety_0_100": NaN,
+   "work_satisfaction_0_100": NaN,
+   "unlocks_per_day": NaN,
+   "night_min": NaN,
+   "n": 221
+  }
+ ],
+ "age_corr": [
+  {
+   "dataset": "B",
+   "age_group20": "20-39",
+   "x": "screen_h",
+   "y": "burnout_0_100",
+   "n": 884,
+   "rho": 0.266,
+   "lo": 0.204,
+   "hi": 0.326,
+   "p": 8.3e-16
+  },
+  {
+   "dataset": "B",
+   "age_group20": "20-39",
+   "x": "screen_h",
+   "y": "focus_0_100",
+   "n": 884,
+   "rho": -0.27,
+   "lo": -0.33,
+   "hi": -0.208,
+   "p": 2.9e-16
+  },
+  {
+   "dataset": "B",
+   "age_group20": "40-59",
+   "x": "screen_h",
+   "y": "burnout_0_100",
+   "n": 122,
+   "rho": 0.306,
+   "lo": 0.136,
+   "hi": 0.459,
+   "p": 0.00061
+  },
+  {
+   "dataset": "B",
+   "age_group20": "40-59",
+   "x": "screen_h",
+   "y": "focus_0_100",
+   "n": 122,
+   "rho": -0.203,
+   "lo": -0.368,
+   "hi": -0.027,
+   "p": 0.025
+  },
+  {
+   "dataset": "B",
+   "age_group20": "Under 20",
+   "x": "screen_h",
+   "y": "burnout_0_100",
+   "n": 216,
+   "rho": 0.204,
+   "lo": 0.072,
+   "hi": 0.328,
+   "p": 0.0026
+  },
+  {
+   "dataset": "B",
+   "age_group20": "Under 20",
+   "x": "screen_h",
+   "y": "focus_0_100",
+   "n": 216,
+   "rho": -0.233,
+   "lo": -0.356,
+   "hi": -0.103,
+   "p": 0.00055
+  },
+  {
+   "dataset": "C",
+   "age_group20": "20-39",
+   "x": "social_media_h",
+   "y": "burnout_0_100",
+   "n": 456,
+   "rho": 0.203,
+   "lo": 0.113,
+   "hi": 0.289,
+   "p": 1.2e-05
+  },
+  {
+   "dataset": "D",
+   "age_group20": "20-39",
+   "x": "screen_h",
+   "y": "burnout_0_100",
+   "n": 132,
+   "rho": 0.157,
+   "lo": -0.014,
+   "hi": 0.32,
+   "p": 0.072
+  },
+  {
+   "dataset": "D",
+   "age_group20": "20-39",
+   "x": "screen_h",
+   "y": "focus_0_100",
+   "n": 132,
+   "rho": -0.12,
+   "lo": -0.285,
+   "hi": 0.052,
+   "p": 0.17
+  },
+  {
+   "dataset": "D",
+   "age_group20": "20-39",
+   "x": "screen_h",
+   "y": "distress_0_100",
+   "n": 132,
+   "rho": 0.186,
+   "lo": 0.015,
+   "hi": 0.345,
+   "p": 0.033
+  },
+  {
+   "dataset": "D",
+   "age_group20": "40-59",
+   "x": "screen_h",
+   "y": "burnout_0_100",
+   "n": 138,
+   "rho": 0.036,
+   "lo": -0.132,
+   "hi": 0.202,
+   "p": 0.67
+  },
+  {
+   "dataset": "D",
+   "age_group20": "40-59",
+   "x": "screen_h",
+   "y": "focus_0_100",
+   "n": 138,
+   "rho": -0.073,
+   "lo": -0.238,
+   "hi": 0.095,
+   "p": 0.39
+  },
+  {
+   "dataset": "D",
+   "age_group20": "40-59",
+   "x": "screen_h",
+   "y": "distress_0_100",
+   "n": 138,
+   "rho": 0.07,
+   "lo": -0.099,
+   "hi": 0.234,
+   "p": 0.42
+  },
+  {
+   "dataset": "D",
+   "age_group20": "60+",
+   "x": "screen_h",
+   "y": "burnout_0_100",
+   "n": 73,
+   "rho": 0.089,
+   "lo": -0.144,
+   "hi": 0.313,
+   "p": 0.45
+  },
+  {
+   "dataset": "D",
+   "age_group20": "60+",
+   "x": "screen_h",
+   "y": "focus_0_100",
+   "n": 73,
+   "rho": -0.065,
+   "lo": -0.29,
+   "hi": 0.168,
+   "p": 0.59
+  },
+  {
+   "dataset": "D",
+   "age_group20": "60+",
+   "x": "screen_h",
+   "y": "distress_0_100",
+   "n": 73,
+   "rho": 0.05,
+   "lo": -0.182,
+   "hi": 0.277,
+   "p": 0.68
+  },
+  {
+   "dataset": "E",
+   "age_group20": "20-39",
+   "x": "screen_h",
+   "y": "focus_0_100",
+   "n": 221,
+   "rho": 0.055,
+   "lo": -0.078,
+   "hi": 0.186,
+   "p": 0.42
+  }
+ ],
+ "D_partial_screen_distress_given_age": 0.113,
+ "D_age_screen_rho": -0.006,
+ "D_age_distress_rho": -0.053,
+ "D_age_unlocks_rho": -0.162,
+ "D_within": [
+  {
+   "x": "screen_h",
+   "y": "energy",
+   "obs": 8497,
+   "people": 342,
+   "within_r": -0.035,
+   "slope_per_unit": -0.26
+  },
+  {
+   "x": "screen_h",
+   "y": "tension",
+   "obs": 8497,
+   "people": 342,
+   "within_r": 0.02,
+   "slope_per_unit": 0.14
+  },
+  {
+   "x": "screen_h",
+   "y": "valence",
+   "obs": 8497,
+   "people": 342,
+   "within_r": -0.048,
+   "slope_per_unit": -0.3
+  },
+  {
+   "x": "screen_h",
+   "y": "next_morning_energy",
+   "obs": 6522,
+   "people": 338,
+   "within_r": -0.011,
+   "slope_per_unit": -0.1
+  },
+  {
+   "x": "screen_h",
+   "y": "next_morning_valence",
+   "obs": 6522,
+   "people": 338,
+   "within_r": -0.014,
+   "slope_per_unit": -0.11
+  },
+  {
+   "x": "night_min",
+   "y": "next_morning_energy",
+   "obs": 6522,
+   "people": 338,
+   "within_r": -0.009,
+   "slope_per_unit": -0.0
+  },
+  {
+   "x": "unlocks",
+   "y": "tension",
+   "obs": 8497,
+   "people": 342,
+   "within_r": 0.048,
+   "slope_per_unit": 0.03
+  }
+ ],
+ "D_heavy_day_next_energy": [
+  {
+   "cat": "2h+ below usual",
+   "mean": -0.06,
+   "size": 789
+  },
+  {
+   "cat": "0.5-2h below",
+   "mean": -0.19,
+   "size": 1741
+  },
+  {
+   "cat": "usual",
+   "mean": 0.55,
+   "size": 1633
+  },
+  {
+   "cat": "0.5-2h above",
+   "mean": 0.03,
+   "size": 1491
+  },
+  {
+   "cat": "2h+ above",
+   "mean": -0.65,
+   "size": 868
+  }
+ ],
+ "E_heavy_interval_productivity": [
+  {
+   "cat": "10+ min/h below usual",
+   "mean": 4.47,
+   "size": 3640
+  },
+  {
+   "cat": "3-10 below",
+   "mean": 2.66,
+   "size": 8856
+  },
+  {
+   "cat": "usual",
+   "mean": -0.05,
+   "size": 6665
+  },
+  {
+   "cat": "3-10 above",
+   "mean": -2.77,
+   "size": 3698
+  },
+  {
+   "cat": "10+ min/h above",
+   "mean": -6.81,
+   "size": 4292
+  }
+ ],
+ "D_work_mode": [
+  {
+   "work_mode": "hybrid",
+   "screen_h": 5.0,
+   "burnout_0_100": 41.5,
+   "distress_0_100": 21.9,
+   "work_satisfaction_0_100": 61.4,
+   "n": 57
+  },
+  {
+   "work_mode": "none",
+   "screen_h": 5.1,
+   "burnout_0_100": 38.8,
+   "distress_0_100": 22.3,
+   "work_satisfaction_0_100": 50.7,
+   "n": 69
+  },
+  {
+   "work_mode": "onsite",
+   "screen_h": 5.0,
+   "burnout_0_100": 41.2,
+   "distress_0_100": 25.8,
+   "work_satisfaction_0_100": 61.7,
+   "n": 187
+  },
+  {
+   "work_mode": "other",
+   "screen_h": 4.8,
+   "burnout_0_100": 38.3,
+   "distress_0_100": 23.0,
+   "work_satisfaction_0_100": 29.6,
+   "n": 9
+  },
+  {
+   "work_mode": "remote",
+   "screen_h": 5.1,
+   "burnout_0_100": 42.2,
+   "distress_0_100": 24.6,
+   "work_satisfaction_0_100": 65.2,
+   "n": 23
+  }
+ ],
+ "B_occupation": [
+  {
+   "occupation": "Employed",
+   "screen_h": 5.4,
+   "burnout_0_100": 57.0,
+   "focus_0_100": 47.8,
+   "n": 469
+  },
+  {
+   "occupation": "Homemaker",
+   "screen_h": 4.8,
+   "burnout_0_100": 55.0,
+   "focus_0_100": 46.7,
+   "n": 83
+  },
+  {
+   "occupation": "Other",
+   "screen_h": 5.0,
+   "burnout_0_100": 53.3,
+   "focus_0_100": 57.8,
+   "n": 29
+  },
+  {
+   "occupation": "Self-employed / Business",
+   "screen_h": 5.4,
+   "burnout_0_100": 55.6,
+   "focus_0_100": 47.5,
+   "n": 138
+  },
+  {
+   "occupation": "Student",
+   "screen_h": 6.2,
+   "burnout_0_100": 63.0,
+   "focus_0_100": 42.4,
+   "n": 454
+  },
+  {
+   "occupation": "Unemployed",
+   "screen_h": 5.4,
+   "burnout_0_100": 53.7,
+   "focus_0_100": 46.9,
+   "n": 49
+  }
+ ],
+ "D_occupation": [
+  {
+   "occupation": "employed",
+   "screen_h": 4.9,
+   "burnout_0_100": 39.9,
+   "distress_0_100": 24.2,
+   "n": 232
+  },
+  {
+   "occupation": "other",
+   "screen_h": 5.0,
+   "burnout_0_100": 37.4,
+   "distress_0_100": 22.7,
+   "n": 8
+  },
+  {
+   "occupation": "retired",
+   "screen_h": 4.5,
+   "burnout_0_100": 40.6,
+   "distress_0_100": 22.0,
+   "n": 29
+  },
+  {
+   "occupation": "self-employed",
+   "screen_h": 5.8,
+   "burnout_0_100": 47.9,
+   "distress_0_100": 26.8,
+   "n": 22
+  },
+  {
+   "occupation": "student",
+   "screen_h": 5.1,
+   "burnout_0_100": 39.9,
+   "distress_0_100": 24.7,
+   "n": 18
+  },
+  {
+   "occupation": "unemployed",
+   "screen_h": 5.6,
+   "burnout_0_100": 43.1,
+   "distress_0_100": 25.2,
+   "n": 36
+  }
+ ]
+}

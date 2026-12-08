@@ -1,0 +1,24 @@
+{
+ "target": "burnout_0_100",
+ "intercept": 43.30065740191768,
+ "numeric": {
+  "screen_h": 0.3408997200280657,
+  "excess_screen_h": -0.7781322697404264,
+  "unlocks_per_day": -0.03129212522341175,
+  "night_min": 0.06116174329770278,
+  "age": -0.01164829430497289,
+  "active": -2.785021811511232
+ },
+ "categorical": {
+  "gender": {
+   "female": 1.7896252080795192,
+   "male": -1.30572400023425,
+   "other": -0.48390120784528035
+  }
+ },
+ "clip": [
+  0,
+  100
+ ],
+ "trained_on": "Dataset D (MobileWell400+), 345 adults 18-72, phone use logged"
+}

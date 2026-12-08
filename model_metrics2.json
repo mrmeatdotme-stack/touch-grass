@@ -1,0 +1,333 @@
+{
+ "model1_survey": {
+  "burnout_0_100": {
+   "linear (ridge)": {
+    "cv_r2": 0.227,
+    "cv_mae": 17.5
+   },
+   "random forest": {
+    "cv_r2": 0.2,
+    "cv_mae": 17.6
+   },
+   "gradient boosting": {
+    "cv_r2": 0.195,
+    "cv_mae": 17.6
+   },
+   "guess_the_average_mae": 20.0,
+   "importance_r2_drop": {
+    "breaks_0_100": 0.102,
+    "waking_phone_0_100": 0.0828,
+    "screen_h": 0.0796,
+    "checking_0_100": 0.0296,
+    "bedtime_phone_0_100": 0.018,
+    "social_share": 0.015,
+    "primary_use": 0.0062,
+    "age_group20": 0.0048,
+    "social_media_h": 0.0046,
+    "occupation": 0.0035,
+    "excess_screen_h": 0.0004,
+    "uses_controls": 0.0003
+   },
+   "calibration": {
+    "pred": [
+     42.1,
+     52.6,
+     59.1,
+     65.4,
+     74.4
+    ],
+    "actual": [
+     41.5,
+     52.6,
+     58.5,
+     67.2,
+     73.8
+    ]
+   }
+  },
+  "focus_0_100": {
+   "linear (ridge)": {
+    "cv_r2": 0.282,
+    "cv_mae": 18.9
+   },
+   "random forest": {
+    "cv_r2": 0.261,
+    "cv_mae": 19.2
+   },
+   "gradient boosting": {
+    "cv_r2": 0.236,
+    "cv_mae": 19.5
+   },
+   "guess_the_average_mae": 22.1,
+   "importance_r2_drop": {
+    "breaks_0_100": 0.1324,
+    "waking_phone_0_100": 0.0658,
+    "screen_h": 0.0401,
+    "checking_0_100": 0.0351,
+    "uses_controls": 0.0236,
+    "social_media_h": 0.0126,
+    "social_share": 0.0072,
+    "bedtime_phone_0_100": 0.0051,
+    "primary_use": 0.0028,
+    "occupation": 0.0023,
+    "excess_screen_h": 0.0021,
+    "age_group20": 0.0009
+   },
+   "calibration": {
+    "pred": [
+     26.7,
+     37.6,
+     45.6,
+     53.3,
+     66.3
+    ],
+    "actual": [
+     26.4,
+     36.6,
+     45.8,
+     52.4,
+     68.3
+    ]
+   }
+  }
+ },
+ "model2_phone": {
+  "burnout_0_100": {
+   "linear (ridge)": {
+    "cv_r2": 0.037,
+    "cv_mae": 15.2
+   },
+   "random forest": {
+    "cv_r2": -0.034,
+    "cv_mae": 15.7
+   },
+   "gradient boosting": {
+    "cv_r2": -0.188,
+    "cv_mae": 17.2
+   },
+   "guess_the_average_mae": 15.3,
+   "importance_r2_drop": {
+    "active": 0.0873,
+    "night_min": 0.028,
+    "gender": 0.0149,
+    "unlocks_per_day": 0.0068,
+    "excess_screen_h": 0.0044,
+    "screen_h": 0.0038,
+    "age": 0.0001
+   },
+   "calibration": {
+    "pred": [
+     34.1,
+     38.2,
+     41.0,
+     43.6,
+     47.3
+    ],
+    "actual": [
+     33.9,
+     39.0,
+     40.7,
+     43.8,
+     46.4
+    ]
+   }
+  },
+  "focus_0_100": {
+   "linear (ridge)": {
+    "cv_r2": -0.003,
+    "cv_mae": 23.2
+   },
+   "random forest": {
+    "cv_r2": -0.004,
+    "cv_mae": 23.2
+   },
+   "gradient boosting": {
+    "cv_r2": -0.041,
+    "cv_mae": 23.5
+   },
+   "guess_the_average_mae": 23.3,
+   "importance_r2_drop": {
+    "active": 0.0275,
+    "night_min": 0.0063,
+    "gender": 0.0057,
+    "screen_h": 0.0034,
+    "excess_screen_h": 0.0007,
+    "unlocks_per_day": 0.0003,
+    "age": 0.0001
+   },
+   "calibration": {
+    "pred": [
+     71.7,
+     74.3,
+     75.8,
+     77.3,
+     79.9
+    ],
+    "actual": [
+     71.0,
+     75.8,
+     74.9,
+     79.7,
+     77.3
+    ]
+   }
+  },
+  "distress_0_100": {
+   "linear (ridge)": {
+    "cv_r2": 0.036,
+    "cv_mae": 14.1
+   },
+   "random forest": {
+    "cv_r2": 0.044,
+    "cv_mae": 14.3
+   },
+   "gradient boosting": {
+    "cv_r2": -0.091,
+    "cv_mae": 15.2
+   },
+   "guess_the_average_mae": 14.6,
+   "importance_r2_drop": {
+    "night_min": 0.0606,
+    "active": 0.0567,
+    "unlocks_per_day": 0.0196,
+    "gender": 0.0164,
+    "excess_screen_h": 0.0014,
+    "screen_h": 0.0008,
+    "age": 0.0003
+   },
+   "calibration": {
+    "pred": [
+     18.2,
+     21.9,
+     24.3,
+     26.3,
+     30.7
+    ],
+    "actual": [
+     18.4,
+     21.9,
+     23.0,
+     27.1,
+     31.2
+    ]
+   }
+  }
+ },
+ "model2_baseline_no_screen": {
+  "burnout_0_100": {
+   "linear (ridge)": {
+    "cv_r2": 0.021,
+    "cv_mae": 15.2
+   },
+   "random forest": {
+    "cv_r2": -0.123,
+    "cv_mae": 16.2
+   },
+   "gradient boosting": {
+    "cv_r2": -0.139,
+    "cv_mae": 16.3
+   },
+   "guess_the_average_mae": 15.3,
+   "importance_r2_drop": {
+    "active": 0.0964,
+    "gender": 0.031,
+    "age": 0.0001
+   },
+   "calibration": {
+    "pred": [
+     33.6,
+     38.3,
+     41.3,
+     44.0,
+     47.1
+    ],
+    "actual": [
+     34.7,
+     39.3,
+     39.8,
+     42.6,
+     47.4
+    ]
+   }
+  },
+  "focus_0_100": {
+   "linear (ridge)": {
+    "cv_r2": 0.01,
+    "cv_mae": 22.9
+   },
+   "random forest": {
+    "cv_r2": -0.06,
+    "cv_mae": 23.7
+   },
+   "gradient boosting": {
+    "cv_r2": -0.124,
+    "cv_mae": 24.5
+   },
+   "guess_the_average_mae": 23.3,
+   "importance_r2_drop": {
+    "active": 0.0341,
+    "gender": 0.008,
+    "age": 0.0001
+   },
+   "calibration": {
+    "pred": [
+     71.3,
+     73.7,
+     75.4,
+     77.4,
+     80.6
+    ],
+    "actual": [
+     68.6,
+     77.8,
+     72.9,
+     79.2,
+     80.2
+    ]
+   }
+  },
+  "distress_0_100": {
+   "linear (ridge)": {
+    "cv_r2": 0.004,
+    "cv_mae": 14.4
+   },
+   "random forest": {
+    "cv_r2": -0.086,
+    "cv_mae": 14.8
+   },
+   "gradient boosting": {
+    "cv_r2": -0.123,
+    "cv_mae": 15.0
+   },
+   "guess_the_average_mae": 14.6,
+   "importance_r2_drop": {
+    "active": 0.0555,
+    "gender": 0.0174,
+    "age": 0.0001
+   },
+   "calibration": {
+    "pred": [
+     19.2,
+     22.6,
+     24.7,
+     26.6,
+     28.8
+    ],
+    "actual": [
+     20.9,
+     20.5,
+     23.9,
+     29.3,
+     27.0
+    ]
+   }
+  }
+ },
+ "model3_personal": {
+  "slope_per_min_per_h_total": -0.268,
+  "extra_slope_per_min_per_h_social": -0.292,
+  "within_r2": 0.027,
+  "obs": 27151,
+  "people": 221
+ }
+}

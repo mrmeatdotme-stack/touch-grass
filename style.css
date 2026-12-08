@@ -1,0 +1,21 @@
+body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; margin: 0; background: #f7f7f5; color: #1a1a1a; }
+main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-size: 28px; margin: 0 0 8px; }
+h2 { font-size: 18px; margin: 28px 0 8px; }
+.lead { color: #555; line-height: 1.6; }
+fieldset { border: 1px solid #ddd; border-radius: 10px; background: #fff; margin: 0 0 12px; padding: 12px 16px; }
+legend { font-weight: 600; padding: 0 4px; }
+select { width: 100%; padding: 8px; font-size: 15px; border-radius: 6px; border: 1px solid #bbb; margin-top: 4px; }
+button { font-size: 16px; padding: 12px 22px; border: 0; border-radius: 8px; background: #257de0; color: #fff; cursor: pointer; }
+button:hover { background: #1b66ba; }
+.error { color: #b3261e; }
+.cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 24px; }
+.card { background: #fff; border: 1px solid #ddd; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 4px; }
+.label { color: #666; font-size: 14px; }
+.big { font-size: 40px; font-weight: 600; }
+.band { font-size: 14px; font-weight: 600; }
+.Low { color: #1e7d32; } .Moderate { color: #a86500; } .High { color: #b3261e; }
+.note { color: #666; font-size: 14px; margin-top: 24px; }
+li { margin: 6px 0; line-height: 1.5; }
+.range { color: #666; font-size: 13px; }
+.estimate { background: #fff4e0; border: 1px solid #f0c27a; color: #7a4a00; border-radius: 8px; padding: 10px 12px; margin-top: 16px; line-height: 1.5; }

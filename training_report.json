@@ -1,0 +1,100 @@
+{
+ "main_model": {
+  "trained_on": "Survey B, 1222 people",
+  "targets": {
+   "burnout": {
+    "algorithm_comparison": {
+     "linear (ridge)": {
+      "r2": 0.231,
+      "mae": 16.4
+     },
+     "random forest": {
+      "r2": 0.201,
+      "mae": 16.6
+     },
+     "gradient boosting": {
+      "r2": 0.2,
+      "mae": 16.5
+     },
+     "baseline_mae_guess_average": 18.8
+    },
+    "chosen": "linear (ridge)",
+    "calibration_by_quintile": {
+     "predicted": [
+      42.7,
+      52.8,
+      59.0,
+      65.1,
+      73.5
+     ],
+     "actual": [
+      42.5,
+      53.0,
+      57.7,
+      67.0,
+      72.7
+     ]
+    }
+   },
+   "productivity": {
+    "algorithm_comparison": {
+     "linear (ridge)": {
+      "r2": 0.282,
+      "mae": 18.9
+     },
+     "random forest": {
+      "r2": 0.261,
+      "mae": 19.2
+     },
+     "gradient boosting": {
+      "r2": 0.236,
+      "mae": 19.5
+     },
+     "baseline_mae_guess_average": 22.1
+    },
+    "chosen": "linear (ridge)",
+    "calibration_by_quintile": {
+     "predicted": [
+      26.7,
+      37.6,
+      45.6,
+      53.3,
+      66.3
+     ],
+     "actual": [
+      26.4,
+      36.6,
+      45.8,
+      52.4,
+      68.3
+     ]
+    }
+   }
+  },
+  "filled_gaps": {
+   "survey_people_with_trend_filled_answer": 165
+  }
+ },
+ "age60_offset_from_mobilewell": {
+  "burnout": -1.38,
+  "productivity": 1.65
+ },
+ "phone_model": {
+  "estimated_from_3_to_6_days": 29,
+  "trained_on": "MobileWell400+, 374 adults (logged)",
+  "targets": {
+   "burnout": {
+    "r2": 0.045,
+    "mae": 15.1
+   },
+   "productivity": {
+    "r2": -0.011,
+    "mae": 22.8
+   },
+   "distress": {
+    "r2": 0.052,
+    "mae": 14.1
+   }
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "intercept": 0,
+ "numeric": {
+  "screen_dev_min_per_h": -0.268,
+  "social_dev_min_per_h": -0.292
+ },
+ "target": "productivity change vs your usual (points)",
+ "trained_on": "Dataset E, 27,151 momentary reports"
+}

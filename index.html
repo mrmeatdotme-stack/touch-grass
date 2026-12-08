@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Screen Time &amp; Burnout Check</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Screen time &amp; burnout check</h1>
+  <p class="lead">Answer 10 questions about how you use screens. The model was trained on 1,222 real survey responses and estimates your burnout and productivity on a 0&ndash;1 scale.</p>
+
+  <form id="quiz"></form>
+  <button id="go" type="button">See my results</button>
+  <p id="error" class="error" hidden></p>
+
+  <section id="results" hidden>
+    <div class="cards">
+      <div class="card"><span class="label">Burnout</span><span id="burnout" class="big"></span><span id="burnoutBand" class="band"></span><span id="burnoutRange" class="range"></span></div>
+      <div class="card"><span class="label">Productivity</span><span id="productivity" class="big"></span><span id="productivityBand" class="band"></span><span id="productivityRange" class="range"></span></div>
+    </div>
+    <p id="estimate" class="estimate" hidden></p>
+    <h2>Your numbers</h2>
+    <ul id="vars"></ul>
+    <h2>What would help most</h2>
+    <ol id="tips"></ol>
+    <p class="note">The likely range shows where the average for people who answer like you most likely falls. One person can differ from it by about &plusmn;0.18. This is a screening estimate, not a diagnosis.</p>
+  </section>
+</main>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

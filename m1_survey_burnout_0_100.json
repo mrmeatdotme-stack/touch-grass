@@ -1,0 +1,43 @@
+{
+ "target": "burnout_0_100",
+ "intercept": 46.312690529140056,
+ "numeric": {
+  "screen_h": 2.0465176857619753,
+  "social_media_h": 0.6998263999505694,
+  "bedtime_phone_0_100": -0.06893806846659856,
+  "waking_phone_0_100": 0.15490511772164992,
+  "checking_0_100": 0.10016185202216284,
+  "breaks_0_100": -0.18068070347291726,
+  "uses_controls": 1.103508861117231,
+  "social_share": -6.87319488433084,
+  "excess_screen_h": -0.40618978948563345
+ },
+ "categorical": {
+  "age_group20": {
+   "20-39": 1.0883462321895925,
+   "40-59": -1.9728542654495866,
+   "Under 20": 0.8845080332599933
+  },
+  "occupation": {
+   "Employed": 0.7820279364333054,
+   "Homemaker": 0.44699622066671196,
+   "Other": -0.171692049693891,
+   "Self-employed / Business": -0.8415972981626041,
+   "Student": 1.139416420984488,
+   "Unemployed": -1.3551512302280484
+  },
+  "primary_use": {
+   "Communication": 0.740795409347537,
+   "Entertainment": -0.09757538187130033,
+   "Gaming": 0.22695590450775027,
+   "Other": 2.12067015115074,
+   "Social media": -1.6082082647475726,
+   "Work or study": -1.3826378183872052
+  }
+ },
+ "clip": [
+  0,
+  100
+ ],
+ "trained_on": "Dataset B, 1,222 survey responses"
+}

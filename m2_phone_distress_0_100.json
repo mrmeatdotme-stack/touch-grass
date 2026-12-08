@@ -1,0 +1,24 @@
+{
+ "target": "distress_0_100",
+ "intercept": 27.002104629424515,
+ "numeric": {
+  "screen_h": 0.10208933080348781,
+  "excess_screen_h": -0.44708558149694366,
+  "unlocks_per_day": -0.05820661810944602,
+  "night_min": 0.0852069065841239,
+  "age": 0.007717685388169775,
+  "active": -2.176968215054342
+ },
+ "categorical": {
+  "gender": {
+   "female": 1.50564042328409,
+   "male": -1.4110113691791195,
+   "other": -0.09462905410498063
+  }
+ },
+ "clip": [
+  0,
+  100
+ ],
+ "trained_on": "Dataset D (MobileWell400+), 345 adults 18-72, phone use logged"
+}
